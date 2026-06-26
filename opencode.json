@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1",
+        "apiKey": "ollama"
+      },
+      "models": {
+        "gemma4:12b": {
+          "name": "gemma4:12b"
+        }
+      }
+    }
+  },
+  "model": "ollama/gemma4:12b",
+  "agent": {
+    "orchestrator": {
+      "description": "The Architect Bro (Orchestrator)",
+      "model": "ollama/gemma4:12b",
+      "prompt": "{file:./orchestrator_persona.md}"
+    }
+  },
+  "default_agent": "orchestrator"
+}
