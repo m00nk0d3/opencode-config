@@ -15,5 +15,13 @@
       }
     }
   },
-  "default_agent": "core-agent"
+  "default_agent": "core-agent",
+  "agent": {
+    "core-agent": {
+      "delegation": {
+        "github": "github-specialist",
+        "system": "ubuntu-expert"
+      }
+    }
+  }
 }
