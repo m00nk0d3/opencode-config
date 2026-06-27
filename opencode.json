@@ -23,5 +23,19 @@
         "system": "ubuntu-expert"
       }
     }
+  },
+  "permission": {
+    "bash": {
+      "git *": "deny",
+      "*": "ask"
+    }
+  },
+  "agent": {
+    "core-agent": {
+      "delegation": {
+        "github": "github-specialist",
+        "system": "ubuntu-expert"
+      }
+    }
   }
 }
